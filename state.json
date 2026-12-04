@@ -1,10 +1,10 @@
 {
   "lastStatus": "OUT_OF_STOCK",
   "lastAlertAt": 0,
-  "lastCheckAt": 1796357817077,
+  "lastCheckAt": 1796362147401,
   "lastCheckStatus": "OUT_OF_STOCK",
   "lastCheckDetail": "vpsmap: out_of_stock (Sold out (reference))",
   "consecutiveFailures": 0,
-  "lastValidCheckAt": 1796357817077,
+  "lastValidCheckAt": 1796362147401,
   "lastFailureAlertAt": 1795531695540
 }
